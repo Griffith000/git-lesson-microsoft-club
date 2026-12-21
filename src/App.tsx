@@ -26,11 +26,10 @@ function App() {
           <p>and another paragraph</p>  
         </div>
       </section>
-
+<article className="ticks"></article>
       <div className="ticks"></div>
-      <div className="ticks"></div>
-      <div className="ticks"></div>
-      <div className="ticks"></div>
+      <article className="ticks"></article>
+      <article className="ticks"></article>
 
       <section id="next-steps">
         <div id="docs">
