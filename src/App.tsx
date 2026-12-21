@@ -22,11 +22,14 @@ function App() {
           </p>
           <p>here is another paragraph</p>
           <p>and another paragraph</p>
-          <p>and another paragraph</p>
+       
           <p>and another paragraph</p>  
         </div>
       </section>
 
+      <div className="ticks"></div>
+      <div className="ticks"></div>
+      <div className="ticks"></div>
       <div className="ticks"></div>
 
       <section id="next-steps">
