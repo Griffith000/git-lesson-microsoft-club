@@ -2,7 +2,9 @@ import React from 'react'
 
 function login() {
   return (
-    <div>login</div>
+  <article className="ticks"></article>
+  <article className="ticks"></article>
+  <article className="ticks"></article>
   )
 }
 
